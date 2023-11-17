@@ -20,4 +20,9 @@ Ddosun é o nome do cachorro que fez parte da infância de Jimin. Segundo o Obse
 
 Jjangu, Odeng e Eomuk - Jin
 
-Por fim, o membro mais velho do BTS, Jin foi dono de um maltês chamado Jjangu. O cachorro, que vivia na casa dos pais do cantor, faleceu em 2017. Além disso, a lista de animais do idol inclui também dois petauros-do-açúcar, uma espécie de marsupial. Eles recebem o nome de Odeng e Eomuk.https://pin.it/yukUNVy![](https://pin.it/3xj7F7z)
+Por fim, o membro mais velho do BTS, Jin foi dono de um maltês chamado Jjangu. O cachorro, que vivia na casa dos pais do cantor, faleceu em 2017. Além disso, a lista de animais do idol inclui também dois petauros-do-açúcar, uma espécie de marsupial. Eles recebem o nome de Odeng e Eomuk.https://pin.it/yukUNVy![](https://pin.it/3xj7F7z) 
+
+Bam-Jungkook
+
+Bam é um doberman marrom que apareceu pela primeira vez na segunda temporada do reality In The Soop, enquanto Song e Paeng são dois galgos italianos bicolores.
+![](https://pin.it/14S9fMx)
